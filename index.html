@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saif Eldeen Elsherbiny — Web Developer & Automation Specialist</title>
+    <meta name="description" content="Professional web development, automation, and scripting services. Fast delivery, clean code, fair prices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>Saif<span class="logo-dot">.</span>Dev<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#contact" class="nav-cta" data-i18n="nav_contact">Get in Touch</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span id="langLabel">عربي</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span data-i18n="hero_badge">Available for Projects</span>
+                </div>
+                <h1 class="hero-title" data-i18n="hero_title">
+                    I Build <span class="gradient-text">Websites</span> &amp;
+                    <span class="gradient-text">Automation</span> That Work
+                </h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">
+                    Clean code. Fast delivery. Fair prices. I turn your ideas into professional, responsive websites and powerful automation scripts.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_work">View My Work</a>
+                    <a href="#contact" class="btn btn-outline" data-i18n="hero_btn_hire">Hire Me</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="24">0</span><span class="stat-suffix" data-i18n="stat_hrs">hrs</span>
+                        <span class="stat-label" data-i18n="stat_delivery">Avg. Delivery</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label" data-i18n="stat_satisfaction">Client Satisfaction</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label" data-i18n="stat_projects">Projects Done</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="code-title">project.js</span>
+                    </div>
+                    <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Saif Eldeen Elsherbiny"</span>,
+  <span class="code-key">skills</span>: [
+    <span class="code-string">"Web Development"</span>,
+    <span class="code-string">"Python Automation"</span>,
+    <span class="code-string">"UI/UX Design"</span>,
+    <span class="code-string">"Data Processing"</span>
+  ],
+  <span class="code-key">available</span>: <span class="code-bool">true</span>,
+  <span class="code-key">deliverySpeed</span>: <span class="code-string">"⚡ Fast"</span>
+};
+
+<span class="code-keyword">function</span> <span class="code-func">buildProject</span>(idea) {
+  <span class="code-keyword">return</span> developer.skills
+    .<span class="code-func">map</span>(skill => <span class="code-func">apply</span>(skill, idea))
+    .<span class="code-func">filter</span>(result => result.quality === <span class="code-string">"excellent"</span>);
+}</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="services_tag">What I Do</span>
+                <h2 class="section-title" data-i18n="services_title">Services</h2>
+                <p class="section-subtitle" data-i18n="services_subtitle">From landing pages to complex automations — I deliver clean, professional solutions on tight deadlines.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3 data-i18n="srv1_title">Landing Pages</h3>
+                    <p data-i18n="srv1_desc">Modern, high-converting landing pages built with clean code. Mobile-first, fast-loading, and SEO-friendly.</p>
+                    <ul class="service-tags">
+                        <li>HTML/CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Responsive</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price" data-i18n="srv1_price">Starting at 800 EGP</span>
+                        <button class="service-btn" data-service="web" data-i18n="btn_order">Order Now →</button>
+                    </div>
+                </div>
+                <div class="service-card featured">
+                    <div class="card-badge" data-i18n="most_popular">Most Popular</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3 data-i18n="srv2_title">Full Business Website</h3>
+                    <p data-i18n="srv2_desc">Complete website solution — design, development, mobile responsiveness, and deployment. Ideal for companies, restaurants, clinics, and startups.</p>
+                    <ul class="service-tags">
+                        <li>Design</li>
+                        <li>Development</li>
+                        <li>Responsive</li>
+                        <li>Deployment</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price" data-i18n="srv2_price">Starting at 2,500 EGP</span>
+                        <button class="service-btn" data-service="full-website" data-i18n="btn_order">Order Now →</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3 data-i18n="srv3_title">Python &amp; Automation</h3>
+                    <p data-i18n="srv3_desc">Custom scripts to automate repetitive tasks, scrape data, process spreadsheets, generate reports, and integrate APIs.</p>
+                    <ul class="service-tags">
+                        <li>Python</li>
+                        <li>Web Scraping</li>
+                        <li>Excel/CSV</li>
+                        <li>APIs</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price" data-i18n="srv3_price">Starting at 600 EGP</span>
+                        <button class="service-btn" data-service="automation" data-i18n="btn_order">Order Now →</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <h3 data-i18n="srv4_title">Bug Fixing &amp; Support</h3>
+                    <p data-i18n="srv4_desc">Quick diagnosis and resolution for website bugs, broken layouts, JavaScript errors, backend issues, and speed optimization.</p>
+                    <ul class="service-tags">
+                        <li>Debugging</li>
+                        <li>HTML/CSS Fix</li>
+                        <li>JS/PHP</li>
+                        <li>Performance</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price" data-i18n="srv4_price">Starting at 350 EGP</span>
+                        <button class="service-btn" data-service="bug-fix" data-i18n="btn_order">Order Now →</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                    </div>
+                    <h3 data-i18n="srv5_title">Design to Code</h3>
+                    <p data-i18n="srv5_desc">Pixel-perfect conversion of your PSD, Figma, or Adobe XD designs into clean, responsive HTML/CSS/JS code.</p>
+                    <ul class="service-tags">
+                        <li>PSD</li>
+                        <li>Figma</li>
+                        <li>Pixel-Perfect</li>
+                        <li>Responsive</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price" data-i18n="srv5_price">Starting at 700 EGP</span>
+                        <button class="service-btn" data-service="design-to-code" data-i18n="btn_order">Order Now →</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                    </div>
+                    <h3 data-i18n="srv6_title">Data &amp; Excel Automation</h3>
+                    <p data-i18n="srv6_desc">Spreadsheet automation, complex Excel formulas, VBA macros, and Python-powered data cleaning &amp; reporting.</p>
+                    <ul class="service-tags">
+                        <li>Excel</li>
+                        <li>Data Cleaning</li>
+                        <li>VBA</li>
+                        <li>Python</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price" data-i18n="srv6_price">Starting at 400 EGP</span>
+                        <button class="service-btn" data-service="data" data-i18n="btn_order">Order Now →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="projects_tag">Portfolio</span>
+                <h2 class="section-title" data-i18n="projects_title">Recent Projects</h2>
+                <p class="section-subtitle" data-i18n="projects_subtitle">Click any project to view full details and features.</p>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
+                <button class="filter-btn" data-filter="web" data-i18n="filter_web">Websites</button>
+                <button class="filter-btn" data-filter="automation" data-i18n="filter_auto">Automation</button>
+                <button class="filter-btn" data-filter="design" data-i18n="filter_design">Design</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web" data-project="cairo-bites">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="placeholder-content">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                <span data-i18n="proj1_badge">Restaurant Website</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj1_title">Cairo Bites — Restaurant Website</h3>
+                        <p data-i18n="proj1_desc">Modern, responsive restaurant website with online menu, photo gallery, reservation form, and Google Maps integration.</p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>Responsive</span>
+                            </div>
+                            <span class="project-more" data-i18n="btn_details">Details →</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="automation" data-project="price-tracker">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="placeholder-content">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                                <span data-i18n="proj2_badge">Price Tracker Bot</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj2_title">E-commerce Price Tracker</h3>
+                        <p data-i18n="proj2_desc">Python bot that monitors product prices across multiple e-commerce sites and sends instant alerts when prices drop.</p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>BeautifulSoup</span>
+                                <span>Automation</span>
+                            </div>
+                            <span class="project-more" data-i18n="btn_details">Details →</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web" data-project="clinic-dashboard">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="placeholder-content">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                                <span data-i18n="proj3_badge">Clinic Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj3_title">Medical Clinic Dashboard</h3>
+                        <p data-i18n="proj3_desc">Patient management dashboard for a local clinic. Appointment scheduling, patient records, and billing in one clean interface.</p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Dashboard</span>
+                            </div>
+                            <span class="project-more" data-i18n="btn_details">Details →</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="design" data-project="photographer-site">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                            <div class="placeholder-content">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                                <span data-i18n="proj4_badge">Portfolio Site</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj4_title">Photographer Portfolio</h3>
+                        <p data-i18n="proj4_desc">Elegant portfolio website for a photographer with image galleries, lightbox viewer, and smooth scroll animations.</p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>Animation</span>
+                            </div>
+                            <span class="project-more" data-i18n="btn_details">Details →</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="automation" data-project="sales-report">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="placeholder-content">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                                <span data-i18n="proj5_badge">Report Generator</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj5_title">Automated Sales Report</h3>
+                        <p data-i18n="proj5_desc">Python script that reads raw sales data from Excel, processes it, generates charts, and exports a formatted PDF report.</p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>Excel</span>
+                            </div>
+                            <span class="project-more" data-i18n="btn_details">Details →</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web" data-project="fitzone-gym">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="placeholder-content">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                                <span data-i18n="proj6_badge">Gym Website</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="proj6_title">FitZone — Gym Landing Page</h3>
+                        <p data-i18n="proj6_desc">High-converting landing page for a fitness center with class schedules, trainer profiles, pricing tables, and signup form.</p>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>Responsive</span>
+                            </div>
+                            <span class="project-more" data-i18n="btn_details">Details →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <div class="section-header left-aligned">
+                    <span class="section-tag" data-i18n="about_tag">About Me</span>
+                    <h2 class="section-title" data-i18n="about_title">Fast. Reliable. Affordable.</h2>
+                </div>
+                <p class="about-text" data-i18n="about_p1">
+                    I'm a Computer Science student passionate about building things that work. Whether it's a sleek website for your business or a Python script that saves you hours of manual work — I deliver clean, professional results on time.
+                </p>
+                <p class="about-text" data-i18n="about_p2">
+                    I believe great work doesn't have to be expensive. I offer agency-quality output at fair prices, with communication that keeps you in the loop every step of the way.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight">
+                        <div class="highlight-icon">⚡</div>
+                        <div>
+                            <h4 data-i18n="hl1_title">Fast Delivery</h4>
+                            <p data-i18n="hl1_desc">Most projects delivered within 24–72 hours</p>
+                        </div>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight-icon">💬</div>
+                        <div>
+                            <h4 data-i18n="hl2_title">Clear Communication</h4>
+                            <p data-i18n="hl2_desc">Regular updates, quick responses, no ghosting</p>
+                        </div>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight-icon">🔄</div>
+                        <div>
+                            <h4 data-i18n="hl3_title">Free Revisions</h4>
+                            <p data-i18n="hl3_desc">Not happy? I'll revise until you are</p>
+                        </div>
+                    </div>
+                    <div class="highlight">
+                        <div class="highlight-icon">💰</div>
+                        <div>
+                            <h4 data-i18n="hl4_title">Fair Pricing</h4>
+                            <p data-i18n="hl4_desc">Professional quality at competitive rates</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-panel">
+                <h3 data-i18n="skills_title">Tech Stack</h3>
+                <div class="skill-bars">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML / CSS</span><span>95%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>React</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Python</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>WordPress</span><span>80%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Node.js</span><span>75%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">Get Started</span>
+                <h2 class="section-title" data-i18n="contact_title">Let's Work Together</h2>
+                <p class="section-subtitle" data-i18n="contact_subtitle">Have a project in mind? Send me a message and I'll get back to you within a few hours.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <a href="mailto:saifeldeenelsherbiny@gmail.com" class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact_email">Email</h4>
+                            <p>saifeldeenelsherbiny@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/201022222689" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact_whatsapp">WhatsApp</h4>
+                            <p dir="ltr">+20 102 222 2689</p>
+                        </div>
+                    </a>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="contact_location">Location</h4>
+                            <p data-i18n="contact_city">Cairo, Egypt</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" data-i18n-placeholder="form_name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" data-i18n-placeholder="form_email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" required>
+                            <option value="" disabled selected data-i18n="form_select">Select a Service</option>
+                            <option value="web" data-i18n="srv1_title">Landing Pages</option>
+                            <option value="full-website" data-i18n="srv2_title">Full Business Website</option>
+                            <option value="automation" data-i18n="srv3_title">Python &amp; Automation</option>
+                            <option value="bug-fix" data-i18n="srv4_title">Bug Fixing &amp; Support</option>
+                            <option value="design-to-code" data-i18n="srv5_title">Design to Code</option>
+                            <option value="data" data-i18n="srv6_title">Data &amp; Excel Automation</option>
+                            <option value="other" data-i18n="form_other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" data-i18n-placeholder="form_msg" placeholder="Tell me about your project..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span data-i18n="form_submit">Send Message</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="logo">
+                    <span class="logo-bracket">&lt;</span>Dev<span class="logo-dot">.</span>Portfolio<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p data-i18n="footer_tagline">Building professional digital solutions at fair prices.</p>
+            </div>
+            <div class="footer-right">
+                <p data-i18n="footer_copy">&copy; 2026 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal-overlay" id="projectModal" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-badge" id="modalBadge"></div>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <p class="modal-desc" id="modalDesc"></p>
+            <h4 class="modal-subtitle" data-i18n="modal_features_title">Key Features</h4>
+            <ul class="modal-features" id="modalFeatures"></ul>
+            <div class="modal-tech" id="modalTech"></div>
+            <button class="btn btn-primary btn-full" id="modalOrderBtn" data-i18n="modal_request">Request a Similar Project</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
